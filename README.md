@@ -1,7 +1,13 @@
 # Checkers engine (4 KB)
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/AuruumAshcroft/mf-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/AuruumAshcroft/mf-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A compact English-draughts engine in a single `main.py` (standard library
-only, no model calls, no clock in the search).
+only, no model calls, no clock in the search). Entry for the
+[make.fun bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201):
+the strongest checkers engine in 4 KB of Python.
 
 ## How it plays
 
